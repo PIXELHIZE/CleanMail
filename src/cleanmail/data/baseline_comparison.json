@@ -4,8 +4,8 @@
   "sample_size": 111,
   "coverage": {
     "baseline_disposable_email_domains": 13,
-    "baseline_groundcat": 27,
-    "baseline_union": 40,
+    "baseline_groundcat": 30,
+    "baseline_union": 43,
     "baseline_intersection": 0,
     "cleanmail": 111
   },
@@ -337,7 +337,7 @@
       "service": "Mohmal CC",
       "region": "global",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": null
+      "baseline_groundcat": "fakeupdatescreen.com"
     },
     {
       "domain": "trafficrider.cc",
@@ -386,7 +386,7 @@
       "service": "TempMailbox / CrazyMailing",
       "region": "global",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": null
+      "baseline_groundcat": "tempmailbox.net"
     },
     {
       "domain": "phyco.org",
@@ -575,7 +575,7 @@
       "service": "mail.cx",
       "region": "japan-search",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": null
+      "baseline_groundcat": "linshiyouxiang.com"
     },
     {
       "domain": "promailtor.com",
