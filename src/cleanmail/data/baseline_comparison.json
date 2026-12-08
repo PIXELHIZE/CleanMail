@@ -4,8 +4,8 @@
   "sample_size": 111,
   "coverage": {
     "baseline_disposable_email_domains": 13,
-    "baseline_groundcat": 30,
-    "baseline_union": 43,
+    "baseline_groundcat": 27,
+    "baseline_union": 40,
     "baseline_intersection": 0,
     "cleanmail": 111
   },
@@ -386,7 +386,7 @@
       "service": "TempMailbox / CrazyMailing",
       "region": "global",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": "tempmailbox.net"
+      "baseline_groundcat": null
     },
     {
       "domain": "phyco.org",
@@ -743,7 +743,7 @@
       "service": "Temp-Mail.org",
       "region": "global",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": "tongtode.com"
+      "baseline_groundcat": null
     },
     {
       "domain": "sudaley.com",
@@ -785,7 +785,7 @@
       "service": "Temp-Mail.org",
       "region": "global",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": "sealjump.com"
+      "baseline_groundcat": null
     }
   ]
 }
