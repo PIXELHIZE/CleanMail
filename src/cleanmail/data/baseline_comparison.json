@@ -4,8 +4,8 @@
   "sample_size": 111,
   "coverage": {
     "baseline_disposable_email_domains": 13,
-    "baseline_groundcat": 27,
-    "baseline_union": 40,
+    "baseline_groundcat": 28,
+    "baseline_union": 41,
     "baseline_intersection": 0,
     "cleanmail": 111
   },
@@ -365,7 +365,7 @@
       "service": "Moohmal",
       "region": "global",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": null
+      "baseline_groundcat": "moohmal.com"
     },
     {
       "domain": "tempmailplus.net",
