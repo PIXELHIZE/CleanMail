@@ -1,8 +1,8 @@
 {
   "name": "CleanMail",
-  "dataset_version": "2026.12.16",
-  "generated_at": "2026-12-16T08:38:50.698Z",
-  "input_fingerprint": "14651c10e8783ae6157d2d03c2b74211dd62cb76bbb4376fac37ff647941f6d6",
+  "dataset_version": "2026.12.17",
+  "generated_at": "2026-12-17T00:12:59.225Z",
+  "input_fingerprint": "eda9b19238ae6b404693f22ad822ea572d1566dccf11ce497284ae0276b12b08",
   "builder_policy_version": 8,
   "policy": {
     "core": "current or historical exact intersection of the two baseline repositories",
@@ -13,9 +13,9 @@
   },
   "community_quorum": 2,
   "counts": {
-    "all_blocked": 240137,
+    "all_blocked": 240153,
     "core": 2960,
-    "community": 237159,
+    "community": 237175,
     "verified": 111,
     "allowlist": 34,
     "mx_patterns": 25,
@@ -47,8 +47,8 @@
     "community_fakefilter": {
       "url": "https://raw.githubusercontent.com/7c/fakefilter/main/txt/data.txt",
       "license": "BSD-3-Clause",
-      "domains": 4702,
-      "sha256": "bfd46fca02806c2c61afbb4eea6ef192d44d63ad281781198752529a72c56bf7",
+      "domains": 4693,
+      "sha256": "66bc29ce1a39594bfd09960ea4b14f6beeabd15e77c6ca9e8194e3d7dd968f7c",
       "revision": null
     },
     "community_burner_email_providers": {
@@ -68,15 +68,15 @@
     "community_eramitgupta": {
       "url": "https://raw.githubusercontent.com/eramitgupta/disposable-email/main/disposable_email.txt",
       "license": "MIT",
-      "domains": 150664,
-      "sha256": "2d7502e0d224986bdf75deb19bea0d961452c24a759c6077c059a36babd5311c",
+      "domains": 150697,
+      "sha256": "4128638102c9bc8d970c8c4174712068e18b0616f63e2d6da30a1403c4800ee0",
       "revision": null
     },
     "community_mailchecker": {
       "url": "https://raw.githubusercontent.com/FGRibreau/mailchecker/master/list.txt",
       "license": "MIT",
-      "domains": 57700,
-      "sha256": "62fbe86bfbc81e2163ec3d8e0b8039d0b53d102dfdf938ac1b93acac9991ad8e",
+      "domains": 57705,
+      "sha256": "84df82f7b2103496fd816b6425adb633a588e5132c8e5cd96bb9704bc8a93ae1",
       "revision": null
     },
     "community_daisy_jp": {
@@ -124,8 +124,8 @@
     "community_tompec": {
       "url": "https://raw.githubusercontent.com/tompec/disposable-email-domains/main/index.json",
       "license": "MIT",
-      "domains": 137558,
-      "sha256": "e0f00e0fd2348a73372022c4cca59e6dfe70108cf79abc108338ff1b7e5b8805",
+      "domains": 137557,
+      "sha256": "f786cfc3155e917dd81d126e82a366e6e5ffb2fb09be2db58921b75ea15eaafe",
       "revision": null
     },
     "community_ffraud": {
@@ -138,8 +138,8 @@
     "community_gtkppr": {
       "url": "https://raw.githubusercontent.com/gtkppr/email-disposable/main/disposable.txt",
       "license": "MIT",
-      "domains": 250555,
-      "sha256": "72ddee241113b8c9d51c2562728b66e943209c822db0b0c00e406db87515882c",
+      "domains": 250583,
+      "sha256": "75b463808178b1f74e1f6d9cd96a6d17dc2179f4e9478a96d37bf96dd4b3a7f8",
       "revision": null
     }
   }
