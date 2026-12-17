@@ -1,8 +1,8 @@
 {
   "name": "CleanMail",
   "dataset_version": "2026.12.17",
-  "generated_at": "2026-12-17T00:12:59.225Z",
-  "input_fingerprint": "eda9b19238ae6b404693f22ad822ea572d1566dccf11ce497284ae0276b12b08",
+  "generated_at": "2026-12-17T22:10:49.257Z",
+  "input_fingerprint": "9f131f374ba67b2f22e1dac1b6d5dd1f73faefd39d7db329a9a847f1309127e9",
   "builder_policy_version": 8,
   "policy": {
     "core": "current or historical exact intersection of the two baseline repositories",
@@ -13,9 +13,9 @@
   },
   "community_quorum": 2,
   "counts": {
-    "all_blocked": 240153,
+    "all_blocked": 240157,
     "core": 2960,
-    "community": 237175,
+    "community": 237179,
     "verified": 111,
     "allowlist": 34,
     "mx_patterns": 25,
@@ -68,8 +68,8 @@
     "community_eramitgupta": {
       "url": "https://raw.githubusercontent.com/eramitgupta/disposable-email/main/disposable_email.txt",
       "license": "MIT",
-      "domains": 150697,
-      "sha256": "4128638102c9bc8d970c8c4174712068e18b0616f63e2d6da30a1403c4800ee0",
+      "domains": 150698,
+      "sha256": "41d5314c3fd4b7fecb221c2574bc3b73b01bf263f41f37c39bc073b474abce5a",
       "revision": null
     },
     "community_mailchecker": {
@@ -118,7 +118,7 @@
       "url": "https://raw.githubusercontent.com/castle/disposable-email-domains/master/disposable-email-domains.txt",
       "license": "MIT",
       "domains": 1000,
-      "sha256": "eb81e79ce198b0e302abd05744372d5b71cc83f321cd3564166fda519505d017",
+      "sha256": "acd19d319c84e7ce449d09bad50d8c176b2f0eae8c39477ba2fef5d0860f2c8e",
       "revision": null
     },
     "community_tompec": {
@@ -138,8 +138,8 @@
     "community_gtkppr": {
       "url": "https://raw.githubusercontent.com/gtkppr/email-disposable/main/disposable.txt",
       "license": "MIT",
-      "domains": 250583,
-      "sha256": "75b463808178b1f74e1f6d9cd96a6d17dc2179f4e9478a96d37bf96dd4b3a7f8",
+      "domains": 250589,
+      "sha256": "4dd655fd899ca5bab52b765575604f1258013ce1bbe8a2947c67d038b6816b66",
       "revision": null
     }
   }
