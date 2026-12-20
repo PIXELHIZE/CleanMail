@@ -1,8 +1,8 @@
 {
   "name": "CleanMail",
-  "dataset_version": "2026.12.19",
-  "generated_at": "2026-12-19T21:25:15.119Z",
-  "input_fingerprint": "650dd2805b3b9600dc36a1af2f107fbc1eb33fd56a3c01ac96acf7be9c722ed4",
+  "dataset_version": "2026.12.20",
+  "generated_at": "2026-12-20T21:41:44.310Z",
+  "input_fingerprint": "175f49bd60a9616d463c12494220dfcd8ca0e198bb52cd694f2067444cfa1723",
   "builder_policy_version": 8,
   "policy": {
     "core": "current or historical exact intersection of the two baseline repositories",
@@ -13,9 +13,9 @@
   },
   "community_quorum": 2,
   "counts": {
-    "all_blocked": 241021,
+    "all_blocked": 241208,
     "core": 2960,
-    "community": 238043,
+    "community": 238230,
     "verified": 111,
     "allowlist": 34,
     "mx_patterns": 25,
@@ -40,15 +40,15 @@
     "community_disposable": {
       "url": "https://raw.githubusercontent.com/disposable/disposable-email-domains/master/domains.txt",
       "license": "MIT",
-      "domains": 111800,
-      "sha256": "953af9be5729aea77cdb4eab694d201a214f754c1200071c472b82aec1117476",
+      "domains": 111991,
+      "sha256": "c6898ec8d5325abcbdd446abeb77169411209a2b64c7b2136d31f8684d742124",
       "revision": null
     },
     "community_fakefilter": {
       "url": "https://raw.githubusercontent.com/7c/fakefilter/main/txt/data.txt",
       "license": "BSD-3-Clause",
-      "domains": 4689,
-      "sha256": "8278f85b6e51a23828632fa4003601b1d5d8c4e7c3bff5a577dd67b53a8e0c76",
+      "domains": 4690,
+      "sha256": "09bab02f036adaaebfb94b294985650bf1b9b5b2a88512015992ea55974326cb",
       "revision": null
     },
     "community_burner_email_providers": {
@@ -68,8 +68,8 @@
     "community_eramitgupta": {
       "url": "https://raw.githubusercontent.com/eramitgupta/disposable-email/main/disposable_email.txt",
       "license": "MIT",
-      "domains": 151432,
-      "sha256": "354901986dba874440643bf6c1b9abc3e9b0169618f99bc2e7a61c349e62037d",
+      "domains": 151603,
+      "sha256": "ccc042abb0226742b55bea5ec28154e66893d533151544ad24e43df0d559d839",
       "revision": null
     },
     "community_mailchecker": {
@@ -110,15 +110,15 @@
     "community_email_data": {
       "url": "https://raw.githubusercontent.com/fnando/email_data/main/data/disposable_domains.txt",
       "license": "MIT",
-      "domains": 197946,
-      "sha256": "85d0bba24f6e2acfe7d902795534e2b96d121720d6518391508f5358a027987e",
+      "domains": 199584,
+      "sha256": "782fd5ac6aa34e2ebe65a44576cdc3bda9c501909946877ef0206fce1894b681",
       "revision": null
     },
     "community_castle": {
       "url": "https://raw.githubusercontent.com/castle/disposable-email-domains/master/disposable-email-domains.txt",
       "license": "MIT",
       "domains": 1000,
-      "sha256": "40cf91fa687c0bfd8a7a914f0407ebf676ddf7c8592990d0b74b1141ed59472f",
+      "sha256": "ae32778731d1fe5db9300d71df399a8bb8d980ec95f05a058118990968b4faf4",
       "revision": null
     },
     "community_tompec": {
@@ -138,8 +138,8 @@
     "community_gtkppr": {
       "url": "https://raw.githubusercontent.com/gtkppr/email-disposable/main/disposable.txt",
       "license": "MIT",
-      "domains": 251428,
-      "sha256": "dddd184585c15b83a2f00cb01ffaf9328c3703eb92d1c41ee4efeb3e112850d2",
+      "domains": 251622,
+      "sha256": "da24399da0e6b9c57d6368667d8468faedf5e8830d7ac5c18653c93039910eba",
       "revision": null
     }
   }
