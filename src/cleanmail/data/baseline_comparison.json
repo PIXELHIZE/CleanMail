@@ -3,9 +3,9 @@
   "observed_at": "2026-08-18",
   "sample_size": 111,
   "coverage": {
-    "baseline_disposable_email_domains": 13,
+    "baseline_disposable_email_domains": 15,
     "baseline_groundcat": 24,
-    "baseline_union": 37,
+    "baseline_union": 39,
     "baseline_intersection": 0,
     "cleanmail": 111
   },
@@ -539,7 +539,7 @@
       "domain": "9k3r.com",
       "service": "mail.cx",
       "region": "japan-search",
-      "baseline_disposable_email_domains": null,
+      "baseline_disposable_email_domains": "9k3r.com",
       "baseline_groundcat": null
     },
     {
@@ -553,7 +553,7 @@
       "domain": "ddker.com",
       "service": "mail.cx",
       "region": "japan-search",
-      "baseline_disposable_email_domains": null,
+      "baseline_disposable_email_domains": "ddker.com",
       "baseline_groundcat": null
     },
     {
