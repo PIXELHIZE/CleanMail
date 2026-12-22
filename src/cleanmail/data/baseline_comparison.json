@@ -4,8 +4,8 @@
   "sample_size": 111,
   "coverage": {
     "baseline_disposable_email_domains": 13,
-    "baseline_groundcat": 28,
-    "baseline_union": 41,
+    "baseline_groundcat": 24,
+    "baseline_union": 37,
     "baseline_intersection": 0,
     "cleanmail": 111
   },
@@ -211,7 +211,7 @@
       "service": "User-provided disposable sample",
       "region": "global",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": "mailingdragon.com"
+      "baseline_groundcat": null
     },
     {
       "domain": "imnmail.com",
@@ -365,7 +365,7 @@
       "service": "Moohmal",
       "region": "global",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": "moohmal.com"
+      "baseline_groundcat": null
     },
     {
       "domain": "tempmailplus.net",
@@ -631,7 +631,7 @@
       "service": "kuku.lu / InstAddr",
       "region": "japan",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": "nemomo.org"
+      "baseline_groundcat": null
     },
     {
       "domain": "mepo.uk",
@@ -701,7 +701,7 @@
       "service": "Temp-Mail.org",
       "region": "global",
       "baseline_disposable_email_domains": null,
-      "baseline_groundcat": "siponly.com"
+      "baseline_groundcat": null
     },
     {
       "domain": "wqeather.com",
